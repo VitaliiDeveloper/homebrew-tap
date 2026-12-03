@@ -7,6 +7,6 @@ brew install vitaliideveloper/tap/screenshot-studio
 screenshots setup
 ```
 
-Homebrew installs Node.js 24 for the CLI. `screenshots setup` downloads the Chromium build that exports use (about 550 MB, once).
+Homebrew installs Node.js 24 and both packages, the CLI and the editor. `screenshots setup` downloads the Chromium build that exports use (about 300 MB, once).
 
 Update with `brew upgrade screenshot-studio`, remove with `brew uninstall screenshot-studio`.
