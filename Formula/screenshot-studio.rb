@@ -3,16 +3,16 @@ class ScreenshotStudio < Formula
 
   desc "Local editor and CLI for App Store, Google Play and Microsoft Store screenshots"
   homepage "https://github.com/VitaliiDeveloper/Screenshot-Studio"
-  url "https://registry.npmjs.org/@screenshot-studio/cli/-/cli-0.1.2.tgz"
-  sha256 "e5b89011cc89cf487b486140464720c0eadb7f316edcb1670c6190dd932bce77"
+  url "https://registry.npmjs.org/@screenshot-studio/cli/-/cli-0.2.0.tgz"
+  sha256 "e6928639e7cf0a77b592d93ec41982dc1538d638b1e88e9246ee757a6155ef97"
   license "Apache-2.0"
 
   depends_on "node@24"
 
   # The editor host is a separate package from 0.1.2; the CLI resolves it from the same node_modules.
   resource "editor" do
-    url "https://registry.npmjs.org/@screenshot-studio/editor/-/editor-0.1.2.tgz"
-    sha256 "f9b4da89bef584f4eaf47fd4daee69dec1b063d55b84b50fa508027307a46681"
+    url "https://registry.npmjs.org/@screenshot-studio/editor/-/editor-0.2.0.tgz"
+    sha256 "86d0cb34d6790bc8a16b899c0f6e79fe2eae70be384ba32233e061ae8f5bbcda"
   end
 
   def install
