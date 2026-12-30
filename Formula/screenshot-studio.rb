@@ -1,18 +1,18 @@
 class ScreenshotStudio < Formula
   include Language::Node::Shebang
 
-  desc "Local editor and CLI for App Store, Google Play and Microsoft Store screenshots"
+  desc "Create product marketing screenshots for app stores and the web"
   homepage "https://github.com/VitaliiDeveloper/Screenshot-Studio"
-  url "https://registry.npmjs.org/@screenshot-studio/cli/-/cli-0.3.1.tgz"
-  sha256 "1aa34a3af1f82df17eb56385e0b9bbf6ff436786f01065d0e5894d8d51b60b18"
-  license "Apache-2.0"
+  url "https://registry.npmjs.org/@screenshot-studio/cli/-/cli-0.4.0.tgz"
+  sha256 "7b591a728e240186a13846f6871b48204045cb1af1d86fd4ccc8a332a0c11f64"
+  license :cannot_represent # Screenshot Studio Community License 1.0
 
   depends_on "node@24"
 
   # The editor host is a separate package from 0.1.2; the CLI resolves it from the same node_modules.
   resource "editor" do
-    url "https://registry.npmjs.org/@screenshot-studio/editor/-/editor-0.3.1.tgz"
-    sha256 "d81d1f7b490230c8fed2455e683ac984647b78b3507a70fbb4dddae94d77099e"
+    url "https://registry.npmjs.org/@screenshot-studio/editor/-/editor-0.4.0.tgz"
+    sha256 "3512e457bada10f88cb4300003d70b503be741574880cebd687beab53f1f807b"
   end
 
   def install
@@ -29,6 +29,10 @@ class ScreenshotStudio < Formula
     <<~EOS
       Run `screenshots setup` once to download the Chromium build that exports use
       (about 300 MB, into Playwright's per-user cache).
+
+      Optional Screenshot Studio skill for external coding agents
+        npx skills add VitaliiDeveloper/Screenshot-Studio --skill screenshot-studio -g
+      For MCP client setup, run screenshots mcp --help.
     EOS
   end
 
